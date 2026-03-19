@@ -1,0 +1,5 @@
+{
+  "name": "Registro de Horas Extras",
+  "description": "Aplicativo para registrar e calcular horas extras, com geração de relatórios e exportação para PDF.",
+  "requestFramePermissions": []
+}

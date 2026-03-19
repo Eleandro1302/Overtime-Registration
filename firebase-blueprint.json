@@ -1,0 +1,21 @@
+{
+  "entities": {
+    "UserPreferences": {
+      "title": "UserPreferences",
+      "description": "User notification preferences",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "reminderDays": { "type": "array", "items": { "type": "string" } },
+        "reminderTime": { "type": "string" }
+      },
+      "required": ["userId", "reminderDays", "reminderTime"]
+    }
+  },
+  "firestore": {
+    "/userPreferences/{userId}": {
+      "schema": "UserPreferences",
+      "description": "User notification preferences"
+    }
+  }
+}
